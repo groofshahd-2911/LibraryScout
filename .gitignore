@@ -1,0 +1,14 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+secrets.*
+*.pem
+*.key
+.langsmith/
+traces/
+*.log
+.DS_Store
+Thumbs.db
